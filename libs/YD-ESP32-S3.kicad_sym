@@ -27,7 +27,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Shared:YD-ESP32-S3"
+		(property "Footprint" ""
 			(at 0 -33.782 0)
 			(effects
 				(font
@@ -87,7 +87,7 @@
 					(type background)
 				)
 			)
-			(pin power_out line
+			(pin power_in line
 				(at -16.51 24.13 0)
 				(length 2.54)
 				(name "3V3"
@@ -271,7 +271,7 @@
 			)
 		)
 		(symbol "YD-ESP32-S3_1_1"
-			(pin power_out line
+			(pin power_in line
 				(at -16.51 26.67 0)
 				(length 2.54)
 				(name "3V3"

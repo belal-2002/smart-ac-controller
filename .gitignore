@@ -13,3 +13,6 @@ fp-info-cache
 *.log
 Thumbs.db
 desktop.ini
+
+# Generated schematic previews
+preview_*.png

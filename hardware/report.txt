@@ -1,0 +1,9 @@
+تم تحديث Thermal_Fuse_98C_16A من F_INT إلى F_INT1.
+تم تحديث K1_30A_CTRL Jumper=L من K1_CTRL إلى K1_CTRL1.
+تم تحديث K1_30A_CONTACTS من K1_PWR إلى K1_PWR1.
+تم تحديث AC_IN (230V) من PS1_AC إلى PS1_AC1.
+تم تحديث DC_OUT (5V 2A) من PS1_DC إلى PS1_DC1.
+تم تحديث Thermal_Cutout من TH_CUT إلى TH_CUT1.
+تم تحديث PZEM004T_AC_CT من U8_AC إلى U8_AC1.
+تم تحديث PZEM004T_TTL_5V من U8_TTL إلى U8_TTL1.
+اكتمل الترقيم.

@@ -1,160 +1,244 @@
 (kicad_sch
-	(version 20250610)
-	(generator "konnect")
+	(version 20260306)
+	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "dea2e85b-c57a-4ced-90fa-f345ad9e1f74")
 	(paper "A4")
-	(lib_symbols
+	(lib_symbols)
+	(sheet
+		(at 200 35)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0bafccf2-585e-4036-b556-34e478dbba94")
+		(property "Sheetname" "Fan Dimmer, EMI & ZCD"
+			(at 200 34.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "03_fan_dimmer_zcd.kicad_sch"
+			(at 200 70.635 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart-ac-controller"
+				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74"
+					(page "4")
+				)
+			)
+		)
 	)
-  (sheet
-    (at 30 35)
-    (size 75 35)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "628e2de5-93d0-4d01-bdb0-ba57fc6d920a")
-    (property "Sheetname" "Power & MCU Core"
-      (at 30 34.365 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "01_power_mcu.kicad_sch"
-      (at 30 70.635 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "smart-ac-controller"
-        (path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74" (page "2"))
-      )
-    )
-  )
-  (sheet
-    (at 115 35)
-    (size 75 35)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "7a3bed15-1d2a-4345-a8b6-9e2f015769af")
-    (property "Sheetname" "Heater 2000W & Protection"
-      (at 115 34.365 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "02_heater_protection.kicad_sch"
-      (at 115 70.635 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "smart-ac-controller"
-        (path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74" (page "3"))
-      )
-    )
-  )
-  (sheet
-    (at 200 35)
-    (size 75 35)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "0bafccf2-585e-4036-b556-34e478dbba94")
-    (property "Sheetname" "Fan Dimmer, EMI & ZCD"
-      (at 200 34.365 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "03_fan_dimmer_zcd.kicad_sch"
-      (at 200 70.635 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "smart-ac-controller"
-        (path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74" (page "4"))
-      )
-    )
-  )
-  (sheet
-    (at 30 95)
-    (size 75 35)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "fd32df0d-186d-4709-9fab-a4f31943e058")
-    (property "Sheetname" "Sensors, ADC & PZEM"
-      (at 30 94.365 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "04_sensors_adc_pzem.kicad_sch"
-      (at 30 130.635 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "smart-ac-controller"
-        (path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74" (page "5"))
-      )
-    )
-  )
-  (sheet
-    (at 115 95)
-    (size 75 35)
-    (exclude_from_sim no)
-    (in_bom yes)
-    (on_board yes)
-    (dnp no)
-    (fields_autoplaced yes)
-    (stroke (width 0.1524) (type solid))
-    (fill (color 0 0 0 0.0))
-    (uuid "38847945-c807-49db-b54e-7f08b79bfa4d")
-    (property "Sheetname" "Peripherals, UI & Alarms"
-      (at 115 94.365 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left bottom))
-    )
-    (property "Sheetfile" "05_peripherals_ui_alarms.kicad_sch"
-      (at 115 130.635 0)
-      (show_name no)
-      (do_not_autoplace no)
-      (effects (font (size 1.27 1.27)) (justify left top))
-    )
-    (instances
-      (project "smart-ac-controller"
-        (path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74" (page "6"))
-      )
-    )
-  )
-  (sheet_instances
-    (path "/"
-      (page "1")
-    )
-  )
-  (embedded_fonts no)
+	(sheet
+		(at 115 95)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "38847945-c807-49db-b54e-7f08b79bfa4d")
+		(property "Sheetname" "Peripherals, UI & Alarms"
+			(at 115 94.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "05_peripherals_ui_alarms.kicad_sch"
+			(at 115 130.635 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart-ac-controller"
+				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30 35)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "628e2de5-93d0-4d01-bdb0-ba57fc6d920a")
+		(property "Sheetname" "Power & MCU Core"
+			(at 30 34.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "01_power_mcu.kicad_sch"
+			(at 30 70.635 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart-ac-controller"
+				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115 35)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7a3bed15-1d2a-4345-a8b6-9e2f015769af")
+		(property "Sheetname" "Heater 2000W & Protection"
+			(at 115 34.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "02_heater_protection.kicad_sch"
+			(at 115 70.635 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart-ac-controller"
+				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30 95)
+		(size 75 35)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fd32df0d-186d-4709-9fab-a4f31943e058")
+		(property "Sheetname" "Sensors, ADC & PZEM"
+			(at 30 94.365 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "04_sensors_adc_pzem.kicad_sch"
+			(at 30 130.635 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "smart-ac-controller"
+				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
 )

@@ -16,3 +16,6 @@ desktop.ini
 
 # Generated schematic previews
 preview_*.png
+
+# Konnect internal transaction history
+.history/

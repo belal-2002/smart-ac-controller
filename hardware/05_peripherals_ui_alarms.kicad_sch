@@ -8574,7 +8574,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c651c529-be12-4b6a-87b6-f89ae55bfa90")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR20"
 			(at 45.72 78.74 0)
 			(hide yes)
 			(effects
@@ -8621,7 +8621,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR01")
+					(reference "#PWR20")
 					(unit 1)
 				)
 			)
@@ -8635,7 +8635,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "e129a25d-323c-474e-9244-7fbe184fc140")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR21"
 			(at 119.38 59.69 0)
 			(hide yes)
 			(effects
@@ -8682,7 +8682,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR02")
+					(reference "#PWR21")
 					(unit 1)
 				)
 			)
@@ -8696,7 +8696,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b9cff744-273a-4404-8028-08de8373a357")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR22"
 			(at 160.02 85.09 0)
 			(hide yes)
 			(effects
@@ -8743,7 +8743,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR03")
+					(reference "#PWR22")
 					(unit 1)
 				)
 			)
@@ -8757,7 +8757,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "42e09f72-fb82-470c-b896-dccc2397fdf2")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR23"
 			(at 241.3 74.93 0)
 			(hide yes)
 			(effects
@@ -8804,7 +8804,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR04")
+					(reference "#PWR23")
 					(unit 1)
 				)
 			)
@@ -8818,7 +8818,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "17ae54d8-3208-4770-b93e-be99607aa528")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR24"
 			(at 264.16 77.47 0)
 			(hide yes)
 			(effects
@@ -8865,7 +8865,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR05")
+					(reference "#PWR24")
 					(unit 1)
 				)
 			)
@@ -8879,7 +8879,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "8a03a6b2-ac4f-490e-abc4-1ba1a666ab47")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR25"
 			(at 57.15 153.67 0)
 			(hide yes)
 			(effects
@@ -8926,7 +8926,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR06")
+					(reference "#PWR25")
 					(unit 1)
 				)
 			)
@@ -8940,7 +8940,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "2c0d1457-1d0c-47c7-a230-7836e31862eb")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR26"
 			(at 57.15 196.85 0)
 			(hide yes)
 			(effects
@@ -8987,7 +8987,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR07")
+					(reference "#PWR26")
 					(unit 1)
 				)
 			)
@@ -9001,7 +9001,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "c3155aa9-056b-4a41-a3e6-d944da1f4e78")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR27"
 			(at 165.1 160.02 0)
 			(hide yes)
 			(effects
@@ -9048,7 +9048,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR08")
+					(reference "#PWR27")
 					(unit 1)
 				)
 			)
@@ -9062,7 +9062,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "edc42ba1-14a5-4c2d-9736-c1d1a22f8f49")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR28"
 			(at 276.86 140.97 0)
 			(hide yes)
 			(effects
@@ -9109,7 +9109,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/38847945-c807-49db-b54e-7f08b79bfa4d"
-					(reference "#PWR09")
+					(reference "#PWR28")
 					(unit 1)
 				)
 			)

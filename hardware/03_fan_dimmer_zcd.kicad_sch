@@ -5565,7 +5565,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "4fa814b8-067e-4c35-b9b0-b349f0015a25")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR10"
 			(at 58.42 87.63 0)
 			(hide yes)
 			(effects
@@ -5612,7 +5612,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/0bafccf2-585e-4036-b556-34e478dbba94"
-					(reference "#PWR01")
+					(reference "#PWR10")
 					(unit 1)
 				)
 			)
@@ -5626,7 +5626,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "b92e56da-585b-489f-91d4-1096e54dc0a1")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR11"
 			(at 58.42 143.51 0)
 			(hide yes)
 			(effects
@@ -5673,7 +5673,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/0bafccf2-585e-4036-b556-34e478dbba94"
-					(reference "#PWR02")
+					(reference "#PWR11")
 					(unit 1)
 				)
 			)
@@ -5687,7 +5687,7 @@
 		(on_board yes)
 		(dnp no)
 		(uuid "3a864501-a9df-4970-950e-64e6f5c3189e")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR12"
 			(at 83.82 193.04 0)
 			(hide yes)
 			(effects
@@ -5734,7 +5734,7 @@
 		(instances
 			(project "smart-ac-controller"
 				(path "/dea2e85b-c57a-4ced-90fa-f345ad9e1f74/0bafccf2-585e-4036-b556-34e478dbba94"
-					(reference "#PWR03")
+					(reference "#PWR12")
 					(unit 1)
 				)
 			)

@@ -11,19 +11,19 @@
 * [مرجع التوصيل وقواعد KiCad](docs/kicad.md)
 * [المخطط الهيكلي الرئيسي (SVG)](docs/schematics/svg/smart-ac-controller.svg)
 
-## صور الدوائر الإلكترونية (الصفحات الخمس)
+## صور الدوائر الإلكترونية (الصفحات الخمس — 3508x2480)
 
 ### الصفحة 1 — التغذية الرئيسية (`12V -> 5V -> 3.3V`)، مفاتيح العزل، ومتحكم ESP32-S3
-![Sheet 1 - Power & MCU Core](docs/schematics/svg/smart-ac-controller-Power%20%26%20MCU%20Core.svg)
+![Sheet 1 - Power & MCU Core](docs/schematics/png/sheet01_power_mcu.png)
 
 ### الصفحة 2 — دائرة الهيتر 2000W، الحماية الرئيسية قبل CT1، وحلقة التيار CT1
-![Sheet 2 - Heater 2000W & Protection](docs/schematics/svg/smart-ac-controller-Heater%202000W%20%26%20Protection.svg)
+![Sheet 2 - Heater 2000W & Protection](docs/schematics/png/sheet02_heater_protection.png)
 
 ### الصفحة 3 — ديمر المروحة، مرحل العزل، مرشح EMI، وكاشف تقاطع الصفر ZCD
-![Sheet 3 - Fan Dimmer, EMI & ZCD](docs/schematics/svg/smart-ac-controller-Fan%20Dimmer%2C%20EMI%20%26%20ZCD.svg)
+![Sheet 3 - Fan Dimmer, EMI & ZCD](docs/schematics/png/sheet03_fan_dimmer_zcd.png)
 
 ### الصفحة 4 — حساسات الحرارة، المحول ADS1115، وموديول PZEM-004T
-![Sheet 4 - Sensors, ADC & PZEM](docs/schematics/svg/smart-ac-controller-Sensors%2C%20ADC%20%26%20PZEM.svg)
+![Sheet 4 - Sensors, ADC & PZEM](docs/schematics/png/sheet04_sensors_adc_pzem.png)
 
 ### الصفحة 5 — الملحقات، الاستقبال اللاسلكي، الإنذار (`12V` لـ J6)، والإضاءة
-![Sheet 5 - Peripherals, UI & Alarms](docs/schematics/svg/smart-ac-controller-Peripherals%2C%20UI%20%26%20Alarms.svg)
+![Sheet 5 - Peripherals, UI & Alarms](docs/schematics/png/sheet05_peripherals_ui_alarms.png)
